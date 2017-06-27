@@ -19,6 +19,5 @@ genealogical database.
 
 Topics
 ------
-[Overview](https://github.com/Serg-Norseman/GEDKeeper/wiki/Overview)
-
-[Roadmap](https://github.com/Serg-Norseman/GEDKeeper/wiki/Roadmap)
+* [[Overview]]
+* [[Roadmap]]
