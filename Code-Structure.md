@@ -1,6 +1,6 @@
 Summary of directory structure
 
-`
+``
 [Root]
 |-- deploy
 |-- design
@@ -15,4 +15,4 @@ Summary of directory structure
     |-- GKv3                  (GKv3 folders branch)
 |-- samples
 |-- scripts
-`
+``
