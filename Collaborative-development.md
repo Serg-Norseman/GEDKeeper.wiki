@@ -32,3 +32,18 @@ This assumes in my presentation the following. I believe that the set of entitie
 
 ## 3. Direction of tests.
 There is a direction to develop and reorganize the tests of Core. Now the core and UI (based on WinForms, NUnitForms) are not too well covered in the tests, and since often the tests were created in a hurry - they are rather chaotic. On the one hand, the development of tests will allow you to study the core of the program well and find points for its improvement, on the other - it will probably be a boring occupation. On the third hand, this is now one of the safest directions, because does not depend on which UI framework will be selected in the future.
+
+##4. The direction of design.
+Currently, the program has an excessive number of dialogues, which irritates many of those who have tried or worked in the program. Theoretically, a possible solution to this problem has been developed, but it can not be started before the final decision on the UI framework. However, current wishes for the development of the current design are accepted.
+
+## 5. Direction of plug-ins.
+This is a good option to implement in the program personal ideas for expanding the functionality. Also allows you to better understand the structure and logic of the program. And in addition, writing plug-ins very quickly allows you to identify weaknesses in architecture and public APIs.
+
+Currently, all available plugins of the program have hung in an undefined state, because It is not known which framework / platform will be used in the future. Existing plugins are tied to WinForms. A number of them will be moved to a new basis later, some will be left in the old version.
+
+##6. Advanced visualization.
+The development of any new forms of visualization will greatly increase the attractiveness for users and the convenience of using the program. However, one must take into account such a moment that for practical everyday use of the program for serious research, and not for temporary entertainment, all necessary diagrams have already been implemented. Practice shows that any other form of displaying diagrams or trees has a weak practical value. Moreover, with the increase in the database, even up to 10-15 thousand people, even the use of classical trees is reduced. First of all, there becomes important are ways to navigate, search and filter data.
+
+On this point, you also need to take into account that any form of visualization should be developed immediately in the Java style, as now the mechanisms TreeChart and CircleChart are implemented. The actual window component must be separated from the data processing and display model (which must be independent of WinForms / SystemDrawing). In order for any changes in the approach, technology or UI framework to port as little code as possible.
+For a block of tree diagrams, we need to choose the way to export the chart to SVG format, regardless of the UI framework chosen.
+
