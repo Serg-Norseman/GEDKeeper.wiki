@@ -49,3 +49,9 @@ For a block of tree diagrams, we need to choose the way to export the chart to S
 
 ## 7. Data, detail for research. Databases and search.
 Currently, there is an urgent need to implement the built-in database of various directories from the Internet, as well as a primary search for them. The database should be replenished at least by developers. The primary search engine should bypass the directories that match the user's language and output a preliminary result with the ability to go to the browser for a more detailed search.
+
+## 8. Statistics, charts and processing.
+Depending on the UI framework chosen, either for Eto or for Java / Swing, we need to select a relatively lightweight, but not to the detriment of functionality, library for outputting "business" graphs (linear trends, bar charts). Because This is necessary for working with data statistics. Currently, the WinForms version of the program uses ZedGraph, which has not been updated for many years and for which there is no port for Eto. If Java / Swing is selected for further development, JFreeChart will probably be selected, which is really quite heavy.
+
+## 9. Localization and internationalization.
+Currently, the program is based on its own, not very well-developed engine of internationalization, which in the future must take into account a lot of specific national, linguistic or ethnic features of processing dates and names. Any assistance in the area of finalizing this area is accepted.
