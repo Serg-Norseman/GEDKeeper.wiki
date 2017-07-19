@@ -41,9 +41,11 @@ This is a good option to implement in the program personal ideas for expanding t
 
 Currently, all available plugins of the program have hung in an undefined state, because It is not known which framework / platform will be used in the future. Existing plugins are tied to WinForms. A number of them will be moved to a new basis later, some will be left in the old version.
 
-##6. Advanced visualization.
+## 6. Advanced visualization.
 The development of any new forms of visualization will greatly increase the attractiveness for users and the convenience of using the program. However, one must take into account such a moment that for practical everyday use of the program for serious research, and not for temporary entertainment, all necessary diagrams have already been implemented. Practice shows that any other form of displaying diagrams or trees has a weak practical value. Moreover, with the increase in the database, even up to 10-15 thousand people, even the use of classical trees is reduced. First of all, there becomes important are ways to navigate, search and filter data.
 
 On this point, you also need to take into account that any form of visualization should be developed immediately in the Java style, as now the mechanisms TreeChart and CircleChart are implemented. The actual window component must be separated from the data processing and display model (which must be independent of WinForms / SystemDrawing). In order for any changes in the approach, technology or UI framework to port as little code as possible.
 For a block of tree diagrams, we need to choose the way to export the chart to SVG format, regardless of the UI framework chosen.
 
+## 7. Data, detail for research. Databases and search.
+Currently, there is an urgent need to implement the built-in database of various directories from the Internet, as well as a primary search for them. The database should be replenished at least by developers. The primary search engine should bypass the directories that match the user's language and output a preliminary result with the ability to go to the browser for a more detailed search.
