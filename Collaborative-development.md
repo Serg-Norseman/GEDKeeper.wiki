@@ -33,7 +33,7 @@ This assumes in my presentation the following. I believe that the set of entitie
 ## 3. Direction of tests.
 There is a direction to develop and reorganize the tests of Core. Now the core and UI (based on WinForms, NUnitForms) are not too well covered in the tests, and since often the tests were created in a hurry - they are rather chaotic. On the one hand, the development of tests will allow you to study the core of the program well and find points for its improvement, on the other - it will probably be a boring occupation. On the third hand, this is now one of the safest directions, because does not depend on which UI framework will be selected in the future.
 
-##4. The direction of design.
+## 4. The direction of design.
 Currently, the program has an excessive number of dialogues, which irritates many of those who have tried or worked in the program. Theoretically, a possible solution to this problem has been developed, but it can not be started before the final decision on the UI framework. However, current wishes for the development of the current design are accepted.
 
 ## 5. Direction of plug-ins.
