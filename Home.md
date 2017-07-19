@@ -20,4 +20,10 @@ genealogical database.
 Topics
 ------
 * [[Overview]]
+* [[Advantages]]
 * [[Roadmap]]
+* Development
+    * [[Architecture Overview]]
+    * [[Code Structure]]
+    * [[Collaborative development]]
+* [[Resources]]
