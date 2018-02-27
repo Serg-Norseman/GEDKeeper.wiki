@@ -26,4 +26,5 @@ Topics
     * [[Architecture Overview]]
     * [[Code Structure]]
     * [[Collaborative development]]
+    * [[Internationalization]]
 * [[Resources]]
