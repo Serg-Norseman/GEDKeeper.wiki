@@ -7,6 +7,7 @@ Currently the program is fully translated into the following languages:
 * Chinese
 * French
 * German
+* Czech
 
 To support the translation process in other languages, you can join the project on the website [Crowdin](https://crowdin.com/project/gedkeeper).
 
