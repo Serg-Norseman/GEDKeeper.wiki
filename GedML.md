@@ -4,7 +4,8 @@ Kay, however, also released a Java language program that translates GEDCOM 5.5 f
 
 
 ***
-1. http://lists.xml.org/archives/xml-dev/199804/msg00282.html
-2. http://homepage.ntlworld.com/michael.h.kay/gedml/
-3. http://users.breathe.com/mhkay/gedml/dtd.html
+1. http://mailman.ic.ac.uk/pipermail/xml-dev/1998-April/003200.html
+2. http://xml.coverpages.org/GedML-Kay-Snapshot200212.html
+3. http://xml.coverpages.org/gedml980821.html
+4. https://www.tamurajones.net/GEDCOMAlternatives.xhtml
 
