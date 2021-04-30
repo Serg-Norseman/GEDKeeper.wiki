@@ -1,0 +1,1 @@
+"Conway's Life" game plugin helps to relax.
