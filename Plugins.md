@@ -1,18 +1,20 @@
 
-* CalculatorPlugin
-* CalendarPlugin
-* ChroniclePlugin
-* DataQualityPlugin
-* FlowInputPlugin
-* HistoryDataPlugin
-* ImageViewerPlugin
-* LifePlugin
-* NamesBookPlugin
-* NavigatorPlugin
-* PedigreeImporterPlugin
-* SamplePlugin
-* StdReports
-* TextSearchPlugin
-* TimeLinePlugin
-* TreeVizPlugin
-* WordsCloudPlugin
+* [[GEDmill plugin]]
+* Calculator plugin
+* Calendar plugin
+* Chronicle plugin
+* DataQuality plugin
+* FlowInput plugin
+* Folders plugin
+* HistoryData plugin
+* ImageViewer plugin
+* Life plugin
+* NamesBook plugin
+* Navigator plugin
+* PedigreeImporter plugin
+* Sample plugin
+* StdReports plugin
+* TextSearch plugin
+* TimeLine plugin
+* TreeViz plugin
+* WordsCloud plugin
