@@ -12,7 +12,7 @@
 * [[NamesBook plugin]]
 * [[Navigator plugin]]
 * [[PedigreeImporter plugin]]
-* Sample plugin
+* [[Sample plugin]]
 * [[StdReports plugin]]
 * [[TextSearch plugin]]
 * [[TimeLine plugin]]
