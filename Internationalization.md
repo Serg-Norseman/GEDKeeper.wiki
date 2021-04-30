@@ -1,13 +1,13 @@
 Currently the program is fully translated into the following languages:
-* Russian
-* English
-* Ukrainian
-* Polish
-* Italian
-* Chinese
-* French
-* German
-* Czech
+* Russian [rus]
+* English [enu]
+* Ukrainian [ukr]
+* Polish [pol]
+* Italian [ita]
+* Chinese [zho]
+* French [fra]
+* German [deu]
+* Czech [cze]
 
 To support the translation process in other languages, you can join the project on the website [Crowdin](https://crowdin.com/project/gedkeeper).
 
