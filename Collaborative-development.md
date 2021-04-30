@@ -61,10 +61,3 @@ Currently, the program is based on its own, not very well-developed engine of in
 
 ## 11. Multimedia.
 
-
-# Summary
-Preliminary outline of the development directions for the next six months or a year, based on the situation analysis:
-1. Start the process of maximum unification of all parts of the program, so that platform-dependent things are isolated from the basic functionality. In particular, take out all external dependencies in a separate assembly, find solutions to eliminate the use of ref / out arguments, eliminate the use of unsigned types, etc. (work out).
-2. Merge GKCommon & GKCore into one, start creating a single SDK. Solve the issue with separating the read / write GEDCOM from the future SDK.
-3. Arrange and improve the coverage of the tests.
-4. Finish the main implementation of UI on Eto, despite the possible deadlock of this port. The main reason is the future behind UI implementations on the basis of layout-frameworks. If circumstances allow porting to Java, the new UI will be ported; with it closer and easier than with the old WinForms.
