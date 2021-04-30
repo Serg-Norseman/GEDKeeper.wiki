@@ -22,6 +22,7 @@ Topics
 * [[Overview]]
 * [[Advantages]]
 * [[Roadmap]]
+* [[Supported file formats]]
 * Development
     * [[Architecture Overview]]
     * [[Code Structure]]
