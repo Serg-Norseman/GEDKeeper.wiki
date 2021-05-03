@@ -7,16 +7,14 @@ Development
 * [Bitbucket](https://bitbucket.org/serg-norseman/gedkeeper/)
 * [Development chat (RU)](https://t.me/gedkeeper_dev_ru)
 
-Forums
+English sites
 * [Forum (EN)](https://groups.google.com/g/gedkeeper-en)
-* [Forum (RU)](https://groups.google.com/g/gedkeeper-ru)
-
-Channels
 * [GEDKeeper channel (EN)](https://t.me/gedkeeper_en)
-* [GEDKeeper channel (RU)](https://t.me/gedkeeper_ru)
-
-Chats
 * [GEDKeeper chat (EN)](https://t.me/gedkeeper_chat_en)
+
+Russian sites
+* [Forum (RU)](https://groups.google.com/g/gedkeeper-ru)
+* [GEDKeeper channel (RU)](https://t.me/gedkeeper_ru)
 * [GEDKeeper chat (RU)](https://t.me/gedkeeper_chat_ru)
 
 Articles
