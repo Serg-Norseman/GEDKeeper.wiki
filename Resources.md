@@ -8,11 +8,13 @@ Development
 * [Development chat (RU)](https://t.me/gedkeeper_dev_ru)
 
 English sites
+* [Home page](https://gedkeeper.github.io/)
 * [Forum (EN)](https://groups.google.com/g/gedkeeper-en)
 * [GEDKeeper channel (EN)](https://t.me/gedkeeper_en)
 * [GEDKeeper chat (EN)](https://t.me/gedkeeper_chat_en)
 
 Russian sites
+* [Home page](https://gedkeeper.github.io/index_rus.html)
 * [Forum (RU)](https://groups.google.com/g/gedkeeper-ru)
 * [GEDKeeper channel (RU)](https://t.me/gedkeeper_ru)
 * [GEDKeeper chat (RU)](https://t.me/gedkeeper_chat_ru)
