@@ -7,6 +7,9 @@ Development
 * [Bitbucket](https://bitbucket.org/serg-norseman/gedkeeper/)
 * [Development chat (RU)](https://t.me/gedkeeper_dev_ru)
 
+Main site (and home page)
+* [Home page](https://gedkeeper.net/)
+
 English sites
 * [Home page](https://gedkeeper.github.io/)
 * [Forum (EN)](https://groups.google.com/g/gedkeeper-en)
