@@ -5,7 +5,6 @@ Development
 * [SourceForge](https://sourceforge.net/projects/gedkeeper/)
 * [GitLab](https://gitlab.com/serg-norseman/gedkeeper)
 * [Bitbucket](https://bitbucket.org/serg-norseman/gedkeeper/)
-
 * [Development chat (RU)](https://t.me/gedkeeper_dev_ru)
 
 Forums
