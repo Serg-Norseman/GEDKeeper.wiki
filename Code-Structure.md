@@ -15,10 +15,10 @@ Summary of directory structure
         |-- GEDKeeper3        (Main assembly for GKv3 implementation)
         |-- GKComponents      (Visual components for GKv3 implementation)
     |-- GKvX                  (GK Xamarin implementation)
-        |-- GEDKeeperU        (Main assembly for GK Xamarin implementation)
+        |-- GEDKeeperX        (Main assembly for GK Xamarin implementation)
         |-- GKComponents      (Visual components for GK Xamarin implementation)
     |-- GKvU                  (GK UWP implementation)
-        |-- GEDKeeperX        (Main assembly for GK UWP implementation)
+        |-- GEDKeeperU        (Main assembly for GK UWP implementation)
         |-- GKComponents      (Visual components for GK UWP implementation)
 |-- samples
 |-- scripts
