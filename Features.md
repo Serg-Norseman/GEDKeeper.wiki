@@ -9,4 +9,4 @@
 * adding multimedia materials
 * output of geographic data on maps (Google, Yandex, OSM)
 * cross-platform project (Windows, Linux)
-* expandability (supports Lua scripts and plug-ins)
+* [[expandability]] (supports Lua scripts and plug-ins)
