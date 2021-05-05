@@ -5,7 +5,7 @@ Key assemblies:
 * [[plugins]] are currently only available for GKv2 implementation (based on WinForms)
 
 [Platform-specific implementations](Implementations):
-* [[GEDKeeper2]]
-* [[GEDKeeper3]]
-* [[GEDKeeperX]]
-* [[GEDKeeperU]]
+* [[GEDKeeper2]] (GKv2)
+* [[GEDKeeper3]] (GKv3)
+* [[GEDKeeperX]] (GKvX)
+* [[GEDKeeperU]] (GKvU)
