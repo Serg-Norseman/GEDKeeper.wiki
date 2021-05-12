@@ -14,5 +14,11 @@ UI
 * MVP
 * [Passive View](https://martinfowler.com/eaaDev/PassiveScreen.html)
 
+Considered UI frameworks
+* [Eto.Forms](https://github.com/picoe/eto) - supports OS X, Linux, Windows
+* [Xamarin](https://github.com/xamarin/xamarin.forms) - supports iOS, Android, Windows and macOS
+* [Avalonia](https://github.com/AvaloniaUI/Avalonia) - supports Windows, Linux, macOS
+* [XWT](https://github.com/mono/xwt) - supports Windows, Linux, macOS
+
 ***
 * [[Development history]]
