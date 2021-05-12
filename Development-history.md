@@ -7,7 +7,7 @@ Porting from Delphi to C#
 [[GEDKeeper2]] (GKv2, last version 2.17.0, development language C#, based on WinForms)
 * 05.08.2011 - present time
 
-[[GEDKeeper3]] (GKv3, no releases, development language C#, based on EtoForms)
+[[GEDKeeper3]] (GKv3, no releases, development language C#, based on [Eto.Forms](https://github.com/picoe/eto))
 * 24.05.2017 - present time
 
 [[GEDKeeperX]] (GKvX, no releases, development language C#, based on Xamarin)
