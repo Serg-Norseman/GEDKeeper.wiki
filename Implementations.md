@@ -1,6 +1,6 @@
 
 * Legacy (NET4.0 & WinForms based), "[[GEDKeeper2]]"
-* Cross-platform (NET Standard & Eto based), codenamed "[[GEDKeeper3]]", interface grinding stage
+* Cross-platform (NET Standard & [Eto.Forms](https://github.com/picoe/eto) based), codenamed "[[GEDKeeper3]]", interface grinding stage
 * Future mobile (NET Standard & Xamarin based), codenamed "[[GEDKeeperX]]", initial experience
 * UWP (NET Standard & UWP based), codenamed "[[GEDKeeperU]]", initial experience
 
