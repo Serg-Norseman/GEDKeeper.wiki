@@ -10,5 +10,9 @@ Key assemblies:
 * [[GEDKeeperX]] (GKvX)
 * [[GEDKeeperU]] (GKvU)
 
+UI
+* MVP
+* [Passive View](https://martinfowler.com/eaaDev/PassiveScreen.html)
+
 ***
 * [[Development history]]
