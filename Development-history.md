@@ -11,7 +11,7 @@ Porting from Delphi to C#
 * 24.05.2017 - present time
 
 [[GEDKeeperJ]] (no releases, port to Java, based on Swing)
-* 24.07.2017 - 23.09.2017, discarded.
+* 24.07.2017 - 23.09.2017, discarded
 
 [[GEDKeeperX]] (GKvX, no releases, development language C#, based on [Xamarin](https://github.com/xamarin/xamarin.forms))
 * 13.10.2018 - present time
