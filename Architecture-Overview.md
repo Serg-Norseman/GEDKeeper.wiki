@@ -5,10 +5,10 @@ Key assemblies:
 * [[plugins]] are currently only available for GKv2 implementation (based on WinForms)
 
 [Platform-specific implementations](Implementations):
-* [[GEDKeeper2]] (GKv2)
-* [[GEDKeeper3]] (GKv3)
-* [[GEDKeeperX]] (GKvX)
-* [[GEDKeeperU]] (GKvU)
+* [[GEDKeeper2]] (GKv2, WinForms)
+* [[GEDKeeper3]] (GKv3, Eto.Forms)
+* [[GEDKeeperX]] (GKvX, Xamarin)
+* [[GEDKeeperU]] (GKvU, UWP)
 
 UI
 * MVP
