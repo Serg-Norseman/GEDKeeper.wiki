@@ -7,7 +7,7 @@
 
 # Compatibility Matrix
 
-| Release | Windows | Linux | Mac OS X |
+| Implementation | Windows | Linux | Mac OS X |
 | --- | --- | --- | --- |
 | GEDKeeper2 | fully operational | fully operational | not supported |
 | GEDKeeper3 | in process | in process | in process |
