@@ -8,13 +8,13 @@ GEDKeeper (GKv1, last version 1.9.1, Delphi, VCL)
 [[GEDKeeper3]] (GKv3, no releases, C#, [Eto.Forms](https://github.com/picoe/eto))
 * 24.05.2017 - present time
 
-[[GEDKeeperJ]] (no releases, Java, Swing)
+GEDKeeperJ (no releases, Java, Swing)
 * 24.07.2017 - 23.09.2017, ported from C# to Java, discarded
 
 [[GEDKeeperX]] (GKvX, no releases, C#, [Xamarin](https://github.com/xamarin/xamarin.forms))
 * 13.10.2018 - present time
 
-[[GEDKeeperU]] (GKvU, no releases, C#, UWP)
+GEDKeeperU (GKvU, no releases, C#, UWP)
 * 05.11.2018 - present time
 
 [[GEDKeeperA]] (GKvA, no releases, C#, Avalonia)
