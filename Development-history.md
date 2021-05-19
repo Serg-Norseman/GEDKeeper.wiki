@@ -1,8 +1,6 @@
 GEDKeeper (GKv1, last version 1.9.1, development language Delphi/Object Pascal)
 * 08.01.2009 - 31.05.2011, finalized
-
-Porting from Delphi to C#
-* 01.06.2011 - 20.07.2011, intermediate stage
+* 01.06.2011 - 20.07.2011, ported from Delphi to C#
 
 [[GEDKeeper2]] (GKv2, last version 2.17.0, development language C#, based on WinForms)
 * 05.08.2011 - present time
