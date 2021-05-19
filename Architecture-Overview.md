@@ -9,6 +9,7 @@ Key assemblies:
 * [[GEDKeeper3]] (GKv3, Eto.Forms)
 * [[GEDKeeperX]] (GKvX, Xamarin)
 * [[GEDKeeperU]] (GKvU, UWP)
+* [[GEDKeeperA]] (GKvA, Avalonia)
 
 UI
 * MVP
