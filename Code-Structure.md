@@ -20,6 +20,9 @@ Summary of directory structure
     |-- GKvU                  (GK UWP implementation)
         |-- GEDKeeperU        (Main assembly for GK UWP implementation)
         |-- GKComponents      (Visual components for GK UWP implementation)
+    |-- GKvA                  (GK Avalonia implementation)
+        |-- GEDKeeperA        (Main assembly for GK Avalonia implementation)
+        |-- GKComponents      (Visual components for GK Avalonia implementation)
 |-- samples
 |-- scripts
 ```
