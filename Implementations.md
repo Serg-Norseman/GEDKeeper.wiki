@@ -4,7 +4,7 @@
 * Cross-platform (NET Standard & [Eto.Forms](https://github.com/picoe/eto) based), codenamed "[[GEDKeeper3]]", interface grinding stage
 * Future mobile (NET Standard & [Xamarin](https://github.com/xamarin/xamarin.forms) based), codenamed "[[GEDKeeperX]]", initial experience
 * Future desktop (NET Standard & UWP based), codenamed "[[GEDKeeperU]]", initial experience
-* Future desktop [2] (NET Standard & Avalonia based), codenamed "[[GEDKeeperA]]", initial experience
+* Future desktop [2] (NET Standard & [Avalonia](https://github.com/AvaloniaUI/Avalonia) based), codenamed "[[GEDKeeperA]]", initial experience
 
 # Compatibility Matrix
 
