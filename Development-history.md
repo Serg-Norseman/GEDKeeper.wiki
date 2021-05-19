@@ -18,3 +18,6 @@ Porting from Delphi to C#
 
 [[GEDKeeperU]] (GKvU, no releases, development language C#, based on UWP)
 * 05.11.2018 - present time
+
+[[GEDKeeperA]] (GKvA, no releases, development language C#, based on Avalonia)
+* 19.05.2021 - present time
