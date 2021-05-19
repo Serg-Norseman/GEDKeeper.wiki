@@ -1,4 +1,4 @@
-GEDKeeper (GKv1, last version 1.9.1, Delphi/Object Pascal)
+GEDKeeper (GKv1, last version 1.9.1, Delphi, VCL)
 * 08.01.2009 - 31.05.2011, finalized
 * 01.06.2011 - 20.07.2011, ported from Delphi to C#
 
