@@ -1,4 +1,4 @@
-GEDKeeperU
+**GEDKeeperU**
 
 Short alias: GKvU.
 
