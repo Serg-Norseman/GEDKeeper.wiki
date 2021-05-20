@@ -15,7 +15,7 @@ GEDKeeperJ (no releases, Java, Swing)
 * 13.10.2018 - present time
 
 GEDKeeperU (GKvU, no releases, C#, UWP)
-* 05.11.2018 - present time
+* 05.11.2018 - 20.05.2021, discarded
 
 [[GEDKeeperA]] (GKvA, no releases, C#, Avalonia)
 * 19.05.2021 - present time
