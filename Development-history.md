@@ -17,5 +17,5 @@ GEDKeeperJ (no releases, Java, Swing)
 [[GEDKeeperU]] (GKvU, no releases, C#, UWP)
 * 05.11.2018 - 20.05.2021, discarded
 
-[[GEDKeeperA]] (GKvA, no releases, C#, Avalonia)
+[[GEDKeeperA]] (GKvA, no releases, C#, [Avalonia](https://github.com/AvaloniaUI/Avalonia))
 * 19.05.2021 - present time
