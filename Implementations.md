@@ -13,7 +13,6 @@
 | GEDKeeper2 | fully operational | fully operational | not supported |
 | GEDKeeper3 | in process | in process | in process |
 | GEDKeeperX | initial experiment | not supported | initial experiment |
-| GEDKeeperU | initial experiment | not supported | not supported |
 | GEDKeeperA | initial experiment | initial experiment | initial experiment |
 
 ***
