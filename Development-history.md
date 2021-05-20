@@ -14,7 +14,7 @@ GEDKeeperJ (no releases, Java, Swing)
 [[GEDKeeperX]] (GKvX, no releases, C#, [Xamarin](https://github.com/xamarin/xamarin.forms))
 * 13.10.2018 - present time
 
-GEDKeeperU (GKvU, no releases, C#, UWP)
+[[GEDKeeperU]] (GKvU, no releases, C#, UWP)
 * 05.11.2018 - 20.05.2021, discarded
 
 [[GEDKeeperA]] (GKvA, no releases, C#, Avalonia)
