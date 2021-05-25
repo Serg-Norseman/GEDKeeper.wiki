@@ -6,7 +6,7 @@ Status: **in work**.
 
 UI framework: Avalonia.
 
-Description: multiple problems with UI elements.
+Description: multiple problems with UI elements. Fully covered by the functionality of Eto.Forms in the absence of the same problems.
 
 Details:
 1. No editable ComboBox - hard required, blocked problem;
