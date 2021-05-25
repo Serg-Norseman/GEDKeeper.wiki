@@ -20,6 +20,7 @@ Considered UI frameworks
 * [Xamarin](https://github.com/xamarin/xamarin.forms) - supports Windows, iOS, Android and macOS
 * [Avalonia](https://github.com/AvaloniaUI/Avalonia) - supports Windows, Linux, macOS
 * [XWT](https://github.com/mono/xwt) - supports Windows, Linux, macOS
+* UWP - supports only Windows
 
 ***
 * [[Development history]]
