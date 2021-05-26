@@ -17,9 +17,6 @@ Summary of directory structure
     |-- GKvX                  (GK Xamarin implementation)
         |-- GEDKeeperX        (Main assembly for GK Xamarin implementation)
         |-- GKComponents      (Visual components for GK Xamarin implementation)
-    |-- GKvA                  (GK Avalonia implementation)
-        |-- GEDKeeperA        (Main assembly for GK Avalonia implementation)
-        |-- GKComponents      (Visual components for GK Avalonia implementation)
 |-- samples
 |-- scripts
 ```
