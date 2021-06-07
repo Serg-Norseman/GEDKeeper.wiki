@@ -19,6 +19,7 @@ Considered UI frameworks
 * [Avalonia](https://github.com/AvaloniaUI/Avalonia) - supports Windows, Linux, macOS
 * [XWT](https://github.com/mono/xwt) - supports Windows, Linux, macOS
 * UWP - supports only Windows
+* [Uno](https://github.com/unoplatform/uno) - supports Windows, iOS, macOS, Android and Linux
 
 ***
 * [[Development history]]
