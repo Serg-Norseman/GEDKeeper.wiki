@@ -23,7 +23,7 @@ Topics
 * [[Advantages]]
 * [[Features]]
 * [[Supported file formats]]
-* [[Development]]
+* Development
     * [[Architecture Overview]]
     * [[Code Structure]]
     * [[Implementations]]
