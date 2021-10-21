@@ -34,4 +34,4 @@ Releases:
 * v2.16.2 [17 Sep 2019]
 * v2.17.0 [14 Mar 2021]
 * v2.18.0 [28 Jul 2021]
-* v2.19.0 [28 Sep 2021]
+* [v2.19.0](https://github.com/Serg-Norseman/GEDKeeper/releases/tag/v2.19.0) [28 Sep 2021]
