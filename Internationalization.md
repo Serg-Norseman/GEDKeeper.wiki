@@ -1,4 +1,4 @@
-Currently the program is fully translated into the following languages:
+Currently the program is translated into the following languages:
 * Russian [rus]
 * English [enu]
 * Ukrainian [ukr]
