@@ -1,0 +1,1 @@
+The sub-project GKMap is based on borrowed code ([GMap.NET](https://github.com/radioman/greatmaps)) and is implemented separately to obtain a more lightweight and specialized solution to support geocoding and map output.
