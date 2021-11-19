@@ -3,6 +3,7 @@
 * [[Calculator plugin]]
 * [[Calendar plugin]]
 * [[Chronicle plugin]]
+* [Communicator plugin](GKCommunicator)
 * [[DataQuality plugin]]
 * [[FlowInput plugin]]
 * [[Folders plugin]]
