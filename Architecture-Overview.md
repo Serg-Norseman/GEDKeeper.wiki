@@ -9,9 +9,16 @@ Key assemblies:
 * [[GEDKeeper3]] (GKv3, Eto.Forms)
 * [[GEDKeeperX]] (GKvX, Xamarin)
 
-UI
+UI Principles
 * MVP
 * [Passive View](https://martinfowler.com/eaaDev/PassiveScreen.html)
+
+User Interface Implementations
+
+* WinForms (versions are lower than 3.0)
+* [EtoForms](https://github.com/picoe/Eto) (version 3.0 and higher)
+* Xamarin (experimental version GKvX)
+
 
 Considered UI frameworks
 * [Eto.Forms](https://github.com/picoe/eto) - supports Windows, Linux, OS X
