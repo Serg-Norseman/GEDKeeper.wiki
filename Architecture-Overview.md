@@ -19,6 +19,11 @@ User Interface Implementations
 * [EtoForms](https://github.com/picoe/Eto) (version 3.0 and higher)
 * Xamarin (experimental version GKvX)
 
+Supported Platforms
+
+* MS Windows
+* Linux
+* OS X (since version 3.0 on the basis of EtoForms)
 
 Considered UI frameworks
 * [Eto.Forms](https://github.com/picoe/eto) - supports Windows, Linux, OS X
