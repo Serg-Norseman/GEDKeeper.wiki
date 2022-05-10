@@ -14,7 +14,8 @@
 
 # Implementations Detail
 
-**GEDKeeper2 (GKv2)**
+
+### GEDKeeper2 (GKv2)
 
 Development period: **05.08.2011 - present time**.
 
@@ -22,7 +23,8 @@ Status: **stable**.
 
 UI framework: WinForms.
 
-**GEDKeeper3 (GKv3)**
+
+### GEDKeeper3 (GKv3)
 
 Development period: **24.05.2017 - present time**.
 
@@ -31,7 +33,27 @@ Status: **design and functional development**.
 UI framework: [Eto.Forms](https://github.com/picoe/eto).
 
 
-**GEDKeeperA (GKvA)**
+### GEDKeeperX (GKvX)
+
+Development period: **13.10.2018 - present time**.
+
+Status: **in developing**.
+
+UI framework: [Xamarin](https://github.com/xamarin/xamarin.forms).
+
+
+### GEDKeeperU (GKvU)
+
+Development period: **05.11.2018 - 20.05.2021**.
+
+Status: **discarded**.
+
+UI framework: UWP.
+
+Reason: using the framework (UWP) targeting only one operating system (Windows) has no future for the project.
+
+
+### GEDKeeperA (GKvA)
 
 Development period: **19.05.2021 - 26.05.2021**.
 
@@ -47,24 +69,6 @@ Details:
 3. No options for disable minimize/resize buttons in dialogs - minor problem;
 4. No masked text box - blocked problem;
 5. An obscure and complex way to implement graphics drawing components using pure framework means without diving into specific platform-specific renders.
-
-**GEDKeeperU (GKvU)**
-
-Development period: **05.11.2018 - 20.05.2021**.
-
-Status: **discarded**.
-
-UI framework: UWP.
-
-Reason: using the framework (UWP) targeting only one operating system (Windows) has no future for the project.
-
-**GEDKeeperX (GKvX)**
-
-Development period: **13.10.2018 - present time**.
-
-Status: **in developing**.
-
-UI framework: [Xamarin](https://github.com/xamarin/xamarin.forms).
 
 
 ***
