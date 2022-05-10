@@ -29,6 +29,5 @@ Topics
     * [[Implementations]]
     * [[User interface]]
     * [[Development history]]
-    * [[Collaborative development]]
     * [[Internationalization]]
 * [[Resources]]
