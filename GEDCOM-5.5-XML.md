@@ -1,5 +1,0 @@
-XML proponents can console themselves with the fact that the GEDCOM 5.5 standard bares some resemblance to a XML markup language. It is human readable text. Instead of XML elements, it delimits genealogical data between a text tag and character return and line feed or both; the tag precedes the data. Finally, GEDCOM 5.5 tags can be nested under other tags, resembling the parent and child node trees of XML elements.
-
-Given these similarities, it is easy to envision an one-to-one translation of GEDCOM 5.5 into a XML language. GEDCOM 5.5 tags could be XML elements; XML's greater than '>' and less than '<' characters could surround the tags, converting them into elements. Open and closed elements could delimit genealogical data. To differentiate it from other proposals, such a XML markup language could be called "GEDCOM 5.5 XML."
-
-Two XML markup languages have come close to describing GEDCOM 5.5 XML: [[GedML]] and [[GeniML]].
