@@ -1,5 +1,14 @@
 # File formats
 
+Supported file formats include:
+
+* [[GEDCOM]] 5.5.1 - loading and saving, full format support;
+* [[GedML]] - import;
+* [[Family.Show]] (*.familyx) - partial import;
+
+Planned:
+* [[GeniML]]
+
 ## GEDCOM
 
 The Church of the Latter-day Saints' [1] GEDCOM 5.5 Standard provides a
