@@ -1,1 +1,0 @@
-3D Visualization (experimental) plugin shows 3D tree diagrams.
